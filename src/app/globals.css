@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "general_sans";
+  src: local("general_sans"), 
+  url("../fonts/Satoshi_Complete/Fonts/OTF/Satoshi-Black.otf") format("opentype");
+  font-weight: normal;
+}
+@font-face {
+  font-family: "light_sans";
+  src: url("../fonts/Satoshi_Complete/Fonts/OTF/Satoshi-Regular.otf") format("opentype");
+  font-weight: normal;
+}
+body{
+  font-family: "general-sans", "light_sans" ;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+.swal-popup {
+  z-index: 1301 !important; /* Adjust as needed */
+}
+
+/* Add some basic SweetAlert2 styles */
+.swal2-popup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.swal2-title {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.swal2-content {
+  font-size: 1em;
+  margin-bottom: 20px;
+}
+
+.swal2-icon {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.swal2-buttonswrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.swal2-confirm,
+.swal2-cancel {
+  font-size: 1em;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.swal2-confirm {
+  background-color: #3085d6;
+  color: #fff;
+}
+
+.swal2-cancel {
+  background-color: #aaa;
+  color: #fff;
+}
+

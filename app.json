@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "db08cf88-74e7-4a0b-a88c-7824b2636060"
+      }
+    },
+    "android": {
+      "package": "com.olakareem.pbr"
+    }
+  }
+}
